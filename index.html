@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTB CPTS Notes</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Highlight.js for code syntax -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h1>CPTS<span>Notes</span></h1>
+            </div>
+            <nav class="nav-menu" id="nav-menu">
+                <!-- Navigation items will be inserted here by JS, or hardcoded below -->
+                <ul>
+                    <li class="nav-item" data-path="HTB-CPTS-Notes/README.md">
+                        <span class="icon">🏠</span> Home
+                    </li>
+                    <li class="nav-category">Modules</li>
+                    <li class="nav-item"
+                        data-path="HTB-CPTS-Notes/1-reconnaissance-and-enumeration/enumeration/initial-enumeration.md">
+                        <span class="icon">🔍</span> Recon & Enumeration
+                    </li>
+                    <li class="nav-item"
+                        data-path="HTB-CPTS-Notes/2-initial-access-and-exploitation/attacking-common-applications/README.md">
+                        <span class="icon">🔓</span> Initial Access
+                    </li>
+                    <li class="nav-item" data-path="HTB-CPTS-Notes/3-injection-based-attacks/command-injections.md">
+                        <span class="icon">💉</span> Injection Scenarios
+                    </li>
+                    <li class="nav-item"
+                        data-path="HTB-CPTS-Notes/4-authentication-and-credential-attacks/broken-authentication.md">
+                        <span class="icon">🔑</span> Auth & Credentials
+                    </li>
+                    <li class="nav-item"
+                        data-path="HTB-CPTS-Notes/5-privilege-escalation/windows-privilege-escalation/README.md">
+                        <span class="icon">🛡️</span> Privilege Escalation
+                    </li>
+                    <li class="nav-item"
+                        data-path="HTB-CPTS-Notes/6-post-exploitation-and-persistence/shells-and-payloads.md">
+                        <span class="icon">💾</span> Post-Exploitation
+                    </li>
+                    <li class="nav-item"
+                        data-path="HTB-CPTS-Notes/7-lateral-movement-and-network-pivoting/pivoting-tunneling-and-port-forwarding.md">
+                        <span class="icon">🕸️</span> Lateral Movement
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-bar">
+                <button id="menu-toggle" class="mobile-only">☰</button>
+                <div class="breadcrumbs" id="breadcrumbs">Home</div>
+                <div class="actions">
+                    <a href="https://github.com/diegofarias84/OffSecStudy" target="_blank" class="github-link">
+                        GitHub Repo ↗
+                    </a>
+                </div>
+            </header>
+
+            <div id="content-display" class="markdown-body">
+                <!-- Markdown content will be rendered here -->
+                <div class="loading-state">
+                    <div class="spinner"></div>
+                    <p>Loading content...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <!-- App Logic -->
+    <script src="app.js"></script>
+</body>
+
+</html>
